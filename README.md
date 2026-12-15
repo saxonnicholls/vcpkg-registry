@@ -40,6 +40,7 @@ target_link_libraries(app PRIVATE snicholls::core)
 
 | Port | Library | CMake |
 |---|---|---|
+| `snicholls-core` | [core](https://github.com/saxonnicholls/core) | `find_package(snicholls_core CONFIG REQUIRED)`, `snicholls::core` |
 
 Ports are added by each library's release.
 
