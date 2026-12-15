@@ -8,7 +8,7 @@ else()
         OUT_SOURCE_PATH SOURCE_PATH
         REPO saxonnicholls/core
         REF "v${VERSION}"
-        SHA512 7d59c14c2d3398c593ffb211ce815affc1cbcae71811cc545b4065149cd1d90cc461d5f9d0219feb8a11ffbf9464dab2456a4720ac082793e038d872830a6ca0
+        SHA512 99b001d725d99fa1dd436739b9cc94f77e42cea0714c906847f6c524c46db3113fc584d5d8ea9e670813cf8a2b44ef000074340b74b0e163f6d8fc3eb899d6d1
         HEAD_REF main)
 endif()
 
