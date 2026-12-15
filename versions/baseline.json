@@ -1,7 +1,7 @@
 {
   "default": {
     "snicholls-core": {
-      "baseline": "0.37.0",
+      "baseline": "0.37.1",
       "port-version": 0
     }
   }
