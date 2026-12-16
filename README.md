@@ -41,6 +41,7 @@ target_link_libraries(app PRIVATE snicholls::core)
 | Port | Library | CMake |
 |---|---|---|
 | `snicholls-core` | [core](https://github.com/saxonnicholls/core) | `find_package(snicholls_core CONFIG REQUIRED)`, `snicholls::core` |
+| `ts-moveables` | [ts-moveables](https://github.com/saxonnicholls/ts-moveables) | `find_package(ts_moveables CONFIG REQUIRED)`, `snicholls::ts_moveables` |
 
 Ports are added by each library's release.
 
