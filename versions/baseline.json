@@ -3,6 +3,10 @@
     "snicholls-core": {
       "baseline": "0.37.1",
       "port-version": 0
+    },
+    "ts-moveables": {
+      "baseline": "1.20.1",
+      "port-version": 0
     }
   }
 }
